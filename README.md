@@ -15,5 +15,5 @@ This project uses an MQ-2 sensor and Raspberry Pi to detect gas and smoke.
 ## Language
 - Python (gpiozero)
 
-## Youtube
+## Video
 - https://www.youtube.com/watch?v=83qNcVvPXaI
